@@ -1,0 +1,76 @@
+body {
+  font-family: 'Comic Neue', cursive;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+.time-bar {
+  font-size: 70px;
+  margin: 10px 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  width: 500px;
+}
+
+.sc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alarm-box {
+  margin-top: 20px;
+}
+
+.alarm-box label {
+  margin: 0 5px;
+}
+
+select {
+  width: 5rem;
+  height: 2rem;
+  border: 2px solid black;
+  border-radius: 12px;
+  margin: 5px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.btn-box {
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  font-family: 'Comic Neue', cursive;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+@media (max-width:480px) {
+  .box{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:10px;
+  }
+}
